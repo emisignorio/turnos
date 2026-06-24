@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agenda Médica — Consultorio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-marca">
+      <div class="header-icono">🏥</div>
+      <div class="header-nombre">
+        Consultorio Médico
+        <span>Panel del Médico</span>
+      </div>
+    </div>
+    <button id="btn-salir" class="btn-salir">Salir</button>
+  </header>
+
+  <main class="contenedor">
+
+    <h2 class="titulo-seccion">Agenda de turnos</h2>
+    <p class="subtitulo-seccion">Consultá y gestioná los turnos de tus pacientes.</p>
+
+    <!-- Filtro por fecha -->
+    <div class="card filtro-card">
+      <div class="filtro-barra">
+        <div class="campo" style="flex:1; min-width:180px; margin:0;">
+          <label for="filtro-fecha">Filtrar por fecha</label>
+          <input type="date" id="filtro-fecha" />
+        </div>
+        <button id="btn-filtrar"   class="btn-filtrar">Ver día</button>
+        <button id="btn-ver-todos" class="btn-filtrar btn-secundario">Ver todos</button>
+      </div>
+    </div>
+
+    <!-- Lista de turnos -->
+    <div id="lista-turnos-doctor">
+      <p class="cargando">Cargando agenda...</p>
+    </div>
+
+  </main>
+
+  <script type="module" src="doctor.js"></script>
+</body>
+</html>

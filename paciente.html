@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis Turnos — Consultorio Médico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-marca">
+      <div class="header-icono">🏥</div>
+      <div class="header-nombre">
+        Consultorio Médico
+        <span>Área del Paciente</span>
+      </div>
+    </div>
+    <button id="btn-salir" class="btn-salir">Salir</button>
+  </header>
+
+  <main class="contenedor">
+
+    <h2 class="titulo-seccion">Bienvenido/a, <span id="saludo-nombre"></span></h2>
+    <p class="subtitulo-seccion">Reservá un turno o consultá los que ya tenés agendados.</p>
+
+    <!-- Formulario de turno -->
+    <div class="card">
+      <h3 class="card-titulo">Reservar un turno</h3>
+
+      <form id="form-turno">
+        <div class="grilla-form">
+
+          <div class="campo">
+            <label for="nombre">Nombre completo <span class="obligatorio">*</span></label>
+            <input type="text" id="nombre" placeholder="Ej: María García" maxlength="80" autocomplete="name" />
+          </div>
+
+          <div class="campo">
+            <label for="edad">Edad <span class="obligatorio">*</span></label>
+            <input type="number" id="edad" placeholder="Ej: 35" min="0" max="120" />
+          </div>
+
+          <div class="campo campo-completo">
+            <label for="contacto">Teléfono o correo electrónico <span class="obligatorio">*</span></label>
+            <input type="text" id="contacto" placeholder="Ej: 11-1234-5678  o  maria@correo.com" />
+            <p class="campo-ayuda">Lo usaremos para recordarte el turno.</p>
+          </div>
+
+          <div class="campo">
+            <label for="fecha">Fecha <span class="obligatorio">*</span></label>
+            <input type="date" id="fecha" />
+          </div>
+
+          <div class="campo">
+            <label for="hora">Horario <span class="obligatorio">*</span></label>
+            <select id="hora">
+              <option value="" disabled selected>Elegí un horario</option>
+              <optgroup label="Mañana">
+                <option value="08:00">08:00</option>
+                <option value="08:30">08:30</option>
+                <option value="09:00">09:00</option>
+                <option value="09:30">09:30</option>
+                <option value="10:00">10:00</option>
+                <option value="10:30">10:30</option>
+                <option value="11:00">11:00</option>
+                <option value="11:30">11:30</option>
+              </optgroup>
+              <optgroup label="Tarde">
+                <option value="14:00">14:00</option>
+                <option value="14:30">14:30</option>
+                <option value="15:00">15:00</option>
+                <option value="15:30">15:30</option>
+                <option value="16:00">16:00</option>
+                <option value="16:30">16:30</option>
+                <option value="17:00">17:00</option>
+                <option value="17:30">17:30</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="campo campo-completo">
+            <label for="motivo">
+              Motivo de la consulta
+              <span style="font-weight:400; color:var(--gris-suave)">(opcional)</span>
+            </label>
+            <textarea id="motivo" placeholder="Describí brevemente el motivo de tu visita..." maxlength="300"></textarea>
+          </div>
+
+        </div>
+
+        <p id="form-feedback" class="form-feedback" style="display:none;"></p>
+
+        <button type="button" id="btn-guardar" class="btn-primario">Confirmar turno</button>
+      </form>
+    </div>
+
+    <!-- Mis turnos -->
+    <h3 class="titulo-seccion" style="font-size:1.25rem; margin-top:0.5rem;">Mis turnos</h3>
+    <p class="subtitulo-seccion">Tus próximas consultas agendadas.</p>
+
+    <div id="lista-turnos">
+      <p class="cargando">Cargando turnos...</p>
+    </div>
+
+  </main>
+
+  <script type="module" src="paciente.js"></script>
+</body>
+</html>

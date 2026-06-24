@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acceso Médico — Consultorio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+
+  <div class="login-caja login-caja--angosta">
+
+    <div class="login-logo">
+      <div class="login-logo-icono">🩺</div>
+      <h1>Acceso médico</h1>
+      <p>Ingresá el código de acceso provisto por el consultorio</p>
+    </div>
+
+    <div class="campo">
+      <label for="pin">Código de acceso</label>
+      <input
+        type="password"
+        id="pin"
+        placeholder="••••"
+        maxlength="8"
+        autocomplete="off"
+        style="font-size:1.4rem; letter-spacing:0.3em; text-align:center;"
+      />
+    </div>
+
+    <p id="pin-error" class="form-feedback error" style="display:none;"></p>
+
+    <button id="btn-ingresar" class="btn-primario">Ingresar</button>
+
+    <a href="index.html" class="btn-toggle" style="display:block; margin-top:1rem;">
+      ← Volver al inicio
+    </a>
+
+  </div>
+
+  <script type="module" src="medico-login.js"></script>
+</body>
+</html>
