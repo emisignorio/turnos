@@ -1,0 +1,90 @@
+:root{--blanco:#FFFFFF;--fondo:#F7F8FA;--pizarra:#2C4A6E;--gris:#8A9BB0;--acento:#4A90B8;--borde:#DCE3EB;--texto:#22313F;--ok:#2E7D5B;--error:#B3402F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3,.marca{font-family:Georgia,"Times New Roman",serif;color:var(--pizarra);font-weight:normal;line-height:1.25}
+h1{font-size:2rem;margin:0 0 .4rem}
+h2{font-size:1.35rem;margin:1.8rem 0 .7rem}
+.ayuda{color:#5B6B7D;margin:0 0 1rem}
+
+/* Encabezado con la línea azul fina (firma del diseño) */
+.cab{background:var(--blanco);border-bottom:2px solid var(--acento)}
+.cab-in{max-width:960px;margin:0 auto;padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.marca{font-size:1.6rem}
+.usuario{display:flex;align-items:center;gap:.9rem}
+.usuario span{color:var(--gris)}
+
+.contenedor{max-width:960px;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+.tarjeta{background:var(--blanco);border:1px solid var(--borde);border-radius:8px;padding:1.75rem;margin-bottom:1.5rem}
+
+label{display:block;font-weight:600;margin:1rem 0 .35rem;color:var(--pizarra)}
+input,select,textarea{width:100%;min-height:56px;padding:.7rem 1rem;font:inherit;color:var(--texto);background:var(--blanco);border:1.5px solid var(--gris);border-radius:6px}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus,.btn:focus-visible,.hora:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:.7rem 1.6rem;font:inherit;font-weight:600;color:#fff;background:var(--pizarra);border:2px solid var(--pizarra);border-radius:6px;cursor:pointer;text-decoration:none}
+.btn:hover{background:#223a57}
+.btn-bloque{width:100%;margin-top:1.5rem}
+.btn-sec{background:var(--blanco);color:var(--pizarra)}
+.btn-sec:hover{background:var(--fondo)}
+.btn-peligro{background:var(--blanco);color:var(--error);border-color:var(--error)}
+.btn-peligro:hover{background:#fbeeec}
+.btn-chico{min-height:44px;padding:.4rem 1rem;font-size:1rem}
+.btn:disabled{opacity:.6;cursor:wait}
+
+.aviso{margin:.8rem 0;padding:.8rem 1rem;border-radius:6px;border-left:5px solid}
+.aviso:empty{display:none}
+.aviso.error{background:#fbeeec;border-color:var(--error);color:#7d2a1d}
+.aviso.ok{background:#e9f5ef;border-color:var(--ok);color:#1e5640}
+.aviso.info{background:#edf4f9;border-color:var(--acento);color:var(--pizarra)}
+
+/* Horarios */
+.grilla-horarios{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:.6rem}
+.hora{min-height:52px;font:inherit;font-weight:600;color:var(--pizarra);background:var(--blanco);border:1.5px solid var(--acento);border-radius:6px;cursor:pointer}
+.hora:hover:not(:disabled){background:#edf4f9}
+.hora.sel{background:var(--pizarra);color:#fff;border-color:var(--pizarra)}
+.hora:disabled{color:var(--gris);background:var(--fondo);border-color:var(--borde);text-decoration:line-through;cursor:not-allowed}
+
+/* Lista de turnos */
+.turno{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1rem 0;border-top:1px solid var(--borde)}
+.turno:first-child{border-top:0}
+.turno-hora{font-family:Georgia,serif;font-size:1.5rem;color:var(--pizarra);min-width:80px}
+.turno-datos{flex:1;min-width:220px}
+.turno-datos strong{display:block;font-size:1.1rem}
+.turno-datos small{color:#5B6B7D;font-size:1rem}
+.acciones{display:flex;gap:.6rem;flex-wrap:wrap}
+.estado{display:inline-block;padding:.1rem .7rem;border-radius:99px;font-size:.9rem;font-weight:600;background:#edf4f9;color:var(--pizarra)}
+.estado.atendido{background:#e9f5ef;color:var(--ok)}
+.vacio{color:var(--gris);padding:1rem 0}
+.barra{display:flex;gap:.6rem;flex-wrap:wrap;align-items:flex-end}
+.barra input{width:auto;min-width:200px}
+.resumen{color:#5B6B7D;margin:.8rem 0 0}
+
+/* Logo */
+.logo{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:inherit}
+.logo-ico{width:46px;height:46px;flex:none}
+.logo-txt{display:flex;flex-direction:column;line-height:1.1}
+.logo-txt small{color:var(--gris);font-size:.85rem;letter-spacing:.03em;margin-top:.15rem}
+@media (max-width:480px){.logo-ico{width:38px;height:38px}.marca{font-size:1.3rem}.logo-txt small{font-size:.78rem}}
+/* Agenda semanal (médico) */
+.enc-panel{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:.5rem}
+.enc-panel h1{margin:0}
+.semana-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:.8rem 0 .6rem}
+#semana{font-family:Georgia,"Times New Roman",serif;color:#5B6B7D;font-size:1.05rem}
+.flechas{display:flex;flex:none}
+.flecha{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;color:var(--gris);background:none;border:0;border-radius:50%;cursor:pointer}
+.flecha:hover{color:var(--pizarra);background:var(--fondo)}
+.flecha:focus-visible,.dia:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+.flecha svg{width:20px;height:20px}
+.dias{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem}
+.dia{display:flex;flex-direction:column;align-items:center;gap:.1rem;min-height:96px;padding:.7rem .25rem;font:inherit;color:var(--pizarra);background:var(--blanco);border:1.5px solid var(--borde);border-radius:8px;cursor:pointer}
+.dia:hover{border-color:var(--acento)}
+.dia-s{font-size:.95rem;color:var(--gris)}
+.dia-n{font-family:Georgia,"Times New Roman",serif;font-size:1.8rem;line-height:1.1}
+.dia-c{font-size:.85rem;color:#5B6B7D}
+.dia.es-hoy::after{content:"";width:6px;height:6px;margin-top:.25rem;border-radius:50%;background:var(--acento)}
+.dia.sel{background:var(--pizarra);border-color:var(--pizarra);color:#fff}
+.dia.sel .dia-s,.dia.sel .dia-c{color:#d5e3ef}
+@media (max-width:480px){.dias{gap:.4rem}.dia{min-height:86px}.dia-n{font-size:1.5rem}.dia-s{font-size:.85rem}.dia-c{font-size:.7rem}}
+@media (max-width:600px){body{font-size:17px}.fila{grid-template-columns:1fr}.tarjeta{padding:1.25rem}.acciones .btn{flex:1}}
+@media print{.cab,.barra,.acciones{display:none}.tarjeta{border:0}}

@@ -1,0 +1,14 @@
+.login-pagina .cab-in{justify-content:center}
+.login-pagina{min-height:100vh;display:flex;flex-direction:column}
+.login-centro{flex:1;display:flex;align-items:center;justify-content:center;padding:1.5rem 1.25rem}
+.login-caja{width:100%;max-width:460px;background:#fff;border:1px solid var(--borde);border-radius:8px;padding:2rem}
+.login-caja h1{text-align:center}
+.login-caja .ayuda{text-align:center}
+.pestanas{display:grid;grid-template-columns:1fr 1fr;border-bottom:2px solid var(--borde);margin:1.2rem 0 .5rem}
+.pestana{min-height:52px;font:inherit;font-weight:600;color:var(--gris);background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;cursor:pointer}
+.pestana[aria-selected="true"]{color:var(--pizarra);border-bottom-color:var(--acento)}
+.clave{position:relative}
+.clave input{padding-right:6.2rem}
+.ver{position:absolute;right:.4rem;top:50%;transform:translateY(-50%);min-height:44px;padding:0 .8rem;font:inherit;font-size:1rem;color:var(--pizarra);background:none;border:0;cursor:pointer;text-decoration:underline}
+.olvide{display:block;margin:1rem auto 0;font:inherit;color:var(--pizarra);background:none;border:0;text-decoration:underline;cursor:pointer;min-height:44px}
+.pie{text-align:center;color:var(--gris);font-size:.95rem;margin-top:1.25rem}
