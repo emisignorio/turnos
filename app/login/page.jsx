@@ -29,7 +29,7 @@ export default function Login() {
               <input id="lClave" type="password" autoComplete="current-password" required />
               <button type="button" className="ver" data-ver="lClave">Mostrar</button>
             </div>
-            <button className="btn btn-bloque" type="submit">Ingresar</button>
+            <button className="btn btn-bloque" type="submit" disabled>Ingresar</button>
           </form>
 
           {/* CREAR CUENTA (solo pacientes) */}
@@ -43,7 +43,7 @@ export default function Login() {
               <input id="rClave" type="password" autoComplete="new-password" minLength="6" required />
               <button type="button" className="ver" data-ver="rClave">Mostrar</button>
             </div>
-            <button className="btn btn-bloque" type="submit">Crear mi cuenta</button>
+            <button className="btn btn-bloque" type="submit" disabled>Crear mi cuenta</button>
           </form>
 
           <p className="pie">El sistema lo lleva automáticamente a la sección que le corresponde.</p>
